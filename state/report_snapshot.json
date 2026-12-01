@@ -1,25 +1,25 @@
 {
-  "date": "30.11",
+  "date": "01.12",
   "totals": {
     "subs": 3,
-    "views": 35591
+    "views": 35611
   },
   "niches": {
     "mind_facts": {
       "subs_total": 1,
-      "views": 1067
+      "views": 1078
     },
     "business_stories": {
       "subs_total": 2,
-      "views": 11668
+      "views": 11671
     },
     "ai_lifehacks": {
       "subs_total": 0,
-      "views": 1588
+      "views": 1589
     },
     "money_facts": {
       "subs_total": 0,
-      "views": 175
+      "views": 178
     },
     "talking_objects": {
       "subs_total": 0,
@@ -31,7 +31,7 @@
     },
     "mystic_stories": {
       "subs_total": 0,
-      "views": 417
+      "views": 418
     },
     "soviet_things": {
       "subs_total": 0,
@@ -39,7 +39,7 @@
     },
     "psy_stories": {
       "subs_total": 0,
-      "views": 833
+      "views": 834
     }
   }
 }
