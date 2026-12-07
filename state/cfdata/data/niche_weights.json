@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-30T02:44:47.228659+03:00",
+  "updated": "2026-12-07T03:00:35.174314+03:00",
   "weights": {
-    "ai_lifehacks": 0.635,
-    "money_facts": 0.523,
-    "talking_objects": 0.528,
-    "mind_facts": 0.545,
-    "history_facts": 1.782,
-    "business_stories": 1.974,
-    "mystic_stories": 0.593,
-    "soviet_things": 1.783,
-    "psy_stories": 0.637
+    "ai_lifehacks": 0.638,
+    "money_facts": 0.524,
+    "talking_objects": 0.529,
+    "mind_facts": 0.544,
+    "history_facts": 1.81,
+    "business_stories": 1.91,
+    "mystic_stories": 0.596,
+    "soviet_things": 1.81,
+    "psy_stories": 0.64
   },
   "avg_views": {
     "ai_lifehacks": 14,
-    "money_facts": 2,
+    "money_facts": 3,
     "talking_objects": 3,
     "mind_facts": 5,
     "history_facts": 137,
-    "business_stories": 158,
+    "business_stories": 148,
     "mystic_stories": 10,
     "soviet_things": 137,
     "psy_stories": 15
@@ -26,9 +26,9 @@
     "ai_lifehacks": 110,
     "money_facts": 70,
     "talking_objects": 71,
-    "mind_facts": 224,
+    "mind_facts": 234,
     "history_facts": 87,
-    "business_stories": 74,
+    "business_stories": 79,
     "mystic_stories": 42,
     "soviet_things": 56,
     "psy_stories": 57
