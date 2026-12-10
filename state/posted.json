@@ -33,6 +33,10 @@
   "2026-12-10": {
     "ig_vk": [
       "business_stories"
+    ],
+    "text": [
+      "business_stories",
+      "mind_facts"
     ]
   }
 }
