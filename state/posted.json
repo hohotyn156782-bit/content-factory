@@ -1,10 +1,4 @@
 {
-  "2026-12-25": {
-    "text": [
-      "business_stories",
-      "mind_facts"
-    ]
-  },
   "2026-12-26": {
     "text": [
       "business_stories",
@@ -38,6 +32,12 @@
   "2027-01-01": {
     "ig_vk": [
       "business_stories"
+    ]
+  },
+  "2027-01-02": {
+    "text": [
+      "business_stories",
+      "mind_facts"
     ]
   }
 }
